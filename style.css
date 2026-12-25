@@ -90,7 +90,7 @@ body {
 
 /* 3. 명제 표시 영역 */
 .proposition-area {
-    height: 160px;
+    min-height: 160px;
     width: 100%;
     display: flex;
     align-items: center;
@@ -123,7 +123,7 @@ body {
 
 #generate-btn {
     width: 100%; /* 버튼은 가득 차게 */
-    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('button-bg.png'); 
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('button-bg.jpg'); 
     background-color: #17006b; 
     background-size: cover;
     background-position: center;
@@ -242,6 +242,6 @@ footer {
         font-size: 1.2rem;
     }
     .proposition-area {
-        height: 140px; 
+        min-height: 140px; 
     }
 }
