@@ -10,3 +10,8 @@
 - 일부러 남겨 둔 것(2026-12-25 점검):
   - `index.html`의 서번트 아이콘을 `https://botc.app/assets/savant_g-n6x1YgAZ.webp`에서 직접 불러온다. botc.app이 파일 이름을 바꾸면 깨지지만, 합칠 때 PG+에 있는 아이콘을 쓰기로 했다.
   - Firefox에서 새로고침하면 언어 선택 상자는 "English"인데 한글 명제가 나올 수 있다(`script.js`의 `STATE.language`가 항상 `'kr'`로 시작). 이번에는 고치지 않았다.
+
+## 작업 요령
+- 만들기·테스트 도구 없음: 정적 파일(`index.html`·`script.js`·`data.js`·`style.css`)뿐. `main`에 올리면 GitHub Pages로 약 1분 뒤 `https://castleq.github.io/BOTC-Savant-generator/`에 반영된다.
+- 명제 겹침 확인: Playwright(`NODE_PATH=$(npm root -g) node 스크립트`)로 `index.html`을 열고, 너비 360·412·430·540px에서 `SAVANT_DATA_KR`·`SAVANT_DATA_EN` 전부를 `#proposition-text`에 넣어 `#generate-btn` 위쪽을 넘는지 잰다. 넘침은 401~600px에서만 났다.
+- 명제를 추가·수정하면 중복부터 확인한다: 같은 명제가 두 번 있으면 두 배로 자주 나온다.
